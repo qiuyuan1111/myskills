@@ -1,0 +1,9 @@
+name: project-extractor
+display_name: 项目提取与面试备战
+short_description: 从大型代码项目中提取子项目并生成面试资料
+description: 分析工作区代码库，提取两个符合真实业务场景的子项目（按6维模板输出），并生成对应面试备战资料（按8模块输出）。适用于AI Agent框架类、大模型应用类教程项目。
+tags:
+  - 项目分析
+  - 面试准备
+  - 代码提取
+  - Agent开发
